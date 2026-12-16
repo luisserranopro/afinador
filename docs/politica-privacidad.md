@@ -1,9 +1,9 @@
 # Política de privacidad de Diapasón
 
-*Última actualización: [FECHA DE PUBLICACIÓN]*
+*Última actualización: 16/12/2026*
 
 Diapasón (en adelante, «la app») es un afinador gratuito. Su responsable es
-[NOMBRE DEL RESPONSABLE], con quien se puede contactar en [CORREO DE CONTACTO].
+Luis Serrano Donaire, con quien se puede contactar en info@luisserrano.pro.
 
 - La app **no pide registro** ni crea cuentas de usuario.
 - La app **no recoge datos personales** ni los envía a ningún servidor.
@@ -22,16 +22,16 @@ de la app o al desinstalarla.
 **Cambios.** Si esta política cambia, la nueva versión se publicará en esta
 misma página, con la fecha de actualización.
 
-**Contacto:** [CORREO DE CONTACTO].
+**Contacto:** info@luisserrano.pro.
 
 ---
 
 # Diapasón Privacy Policy
 
-*Last updated: [PUBLICATION DATE]*
+*Last updated: 16/12/2026*
 
-Diapasón ("the app") is a free tuner provided by [NAME], who can be contacted
-at [CONTACT EMAIL].
+Diapasón ("the app") is a free tuner provided by Luis Serrano Donaire, who can be contacted
+at info@luisserrano.pro.
 
 - No sign-up and no user accounts.
 - No personal data is collected or sent to any server.
@@ -48,4 +48,4 @@ data or uninstall it.
 
 **Changes.** Any update will be published on this page with its date.
 
-**Contact:** [CONTACT EMAIL].
+**Contact:** info@luisserrano.pro.
